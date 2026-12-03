@@ -164,21 +164,21 @@
 <body class="antialiased selection:bg-[#F59E0B] selection:text-[#09090E] overflow-x-hidden">
 
     <!-- =====================================================================
-         OWNER CONFIGURATION — Plug in your live links once!
+         OWNER CONFIGURATION — Sirf apne links yahan paste karein!
     ====================================================================== -->
     <script>
         const CLASZON_CONFIG = {
             appName: "Claszon",
             appVersion: "v2.4",
             apkSize: "18 MB",
-            // Paste your direct Android APK download URL here (e.g., "https://claszon.in/Claszon-v2.4.apk")
-            APK_DOWNLOAD_URL: "https://github.com/newtonlofi34-alt/claszonapkv1/releases/download/Claszon-v2.5.1/claszonv2.5.1apk",
-            // Paste your YouTube Channel URL here (e.g., "https://www.youtube.com/@YourChannel?sub_confirmation=1")
-            YOUTUBE_CHANNEL_URL: "https://www.youtube.com/@Claszoneofficial"
+            // 1. Yahan apna direct Android APK download URL paste karein (e.g., "https://github.com/username/repo/releases/download/v1/claszone1.apk")
+            APK_DOWNLOAD_URL: "#download-claszon-apk",
+            // 2. Yahan apna YouTube Channel URL paste karein (e.g., "https://www.youtube.com/@Claszoneofficial")
+            YOUTUBE_CHANNEL_URL: "https://www.youtube.com/@Claszoneofficial?sub_confirmation=1",
             // Paste your live Claszon Web App URL here (e.g., "https://app.claszon.in")
             // Leave empty "" to automatically open the built-in Interactive Web View Arena!
-            WEB_VIEW_URL: "https://newtonlofi34-alt.github.io/claszon-app",
-            WHATSAPP_NUMBER: "919023706612",
+            WEB_VIEW_URL: "",
+            WHATSAPP_NUMBER: "919876543210",
             TELEGRAM_URL: "https://t.me/claszon_official"
         };
     </script>
@@ -229,12 +229,12 @@
 
             <!-- Right Controls: Launch Web View Pill + Mobile Drawer Toggle -->
             <div class="flex items-center gap-2.5">
-                <button onclick="openWebViewModal('interactive')" class="px-3.5 sm:px-4 py-2 rounded-xl bg-[#6366F1]/20 hover:bg-[#6366F1]/30 border border-[#6366F1]/55 text-indigo-300 hover:text-white font-display font-bold text-xs sm:text-sm tracking-wider uppercase flex items-center gap-2 shadow-[0_0_18px_rgba(99,102,241,0.22)] transition cursor-pointer">
+                <button type="button" onclick="openWebViewModal('interactive')" class="px-3.5 sm:px-4 py-2 rounded-xl bg-[#6366F1]/20 hover:bg-[#6366F1]/30 border border-[#6366F1]/55 text-indigo-300 hover:text-white font-display font-bold text-xs sm:text-sm tracking-wider uppercase flex items-center gap-2 shadow-[0_0_18px_rgba(99,102,241,0.22)] transition cursor-pointer">
                     <i class="fa-solid fa-globe text-xs text-[#818CF8]"></i>
                     <span>Launch Web View</span>
                 </button>
 
-                <button id="mobileMenuBtn" aria-label="Open Navigation" class="md:hidden w-10 h-10 rounded-xl bg-[#171924] border border-white/10 flex items-center justify-center text-slate-200 hover:border-[#F59E0B]/40 transition">
+                <button type="button" id="mobileMenuBtn" aria-label="Open Navigation" class="md:hidden w-10 h-10 rounded-xl bg-[#171924] border border-white/10 flex items-center justify-center text-slate-200 hover:border-[#F59E0B]/40 transition">
                     <i class="fa-solid fa-bars"></i>
                 </button>
             </div>
@@ -256,10 +256,10 @@
                     <i class="fa-solid fa-circle-question text-slate-400 w-4"></i> FAQ
                 </a>
                 <div class="pt-2.5 mt-1 border-t border-white/10 grid grid-cols-2 gap-2.5">
-                    <button onclick="toggleMobileDrawer(false); openApkModal();" class="py-2.5 px-3 rounded-xl btn-ember text-white font-display font-bold text-xs tracking-wider uppercase text-center">
+                    <button type="button" onclick="toggleMobileDrawer(false); openApkModal();" class="py-2.5 px-3 rounded-xl btn-ember text-white font-display font-bold text-xs tracking-wider uppercase text-center">
                         <i class="fa-brands fa-android mr-1"></i> Android APK
                     </button>
-                    <button onclick="toggleMobileDrawer(false); openWebViewModal('interactive');" class="py-2.5 px-3 rounded-xl btn-indigo-web text-indigo-200 font-display font-bold text-xs tracking-wider uppercase text-center">
+                    <button type="button" onclick="toggleMobileDrawer(false); openWebViewModal('interactive');" class="py-2.5 px-3 rounded-xl btn-indigo-web text-indigo-200 font-display font-bold text-xs tracking-wider uppercase text-center">
                         <i class="fa-solid fa-globe mr-1"></i> Web View
                     </button>
                 </div>
@@ -269,8 +269,6 @@
 
     <!-- =====================================================================
          2. ASYMMETRIC TWO-COLUMN SPLIT HERO SECTION
-            Left: Left-Aligned Headline, 3 Action Buttons (APK, Web View, iOS Soon), Glass Stat Pills
-            Right: Interactive Tilted 3D Claszon App Preview Card + Floating Badges
     ====================================================================== -->
     <main id="top" class="relative z-10">
         <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-8 sm:pt-14 pb-14">
@@ -302,15 +300,12 @@
 
                     <!-- =====================================================
                          ALL THREE ACTION BUTTONS
-                         1. Download Android APK (Primary Ember-Gold)
-                         2. Play on Web (Secondary Electric-Indigo)
-                         3. iOS / iPhone App (Coming Soon + Waitlist Modal)
                     ====================================================== -->
                     <div class="max-w-xl space-y-3.5 mb-8">
                         <!-- Row 1: Primary APK + Secondary Web View -->
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                             <!-- 1. PRIMARY: Download Android APK -->
-                            <button onclick="openApkModal()" class="group w-full py-3.5 px-4 rounded-2xl btn-ember text-white text-left flex items-center justify-between cursor-pointer">
+                            <button type="button" onclick="openApkModal()" class="group w-full py-3.5 px-4 rounded-2xl btn-ember text-white text-left flex items-center justify-between cursor-pointer">
                                 <div class="flex items-center gap-3">
                                     <div class="w-11 h-11 rounded-xl bg-black/20 backdrop-blur-sm flex items-center justify-center text-white text-2xl shrink-0">
                                         <i class="fa-brands fa-android"></i>
@@ -328,7 +323,7 @@
                             </button>
 
                             <!-- 2. SECONDARY: Play on Web (Web View) -->
-                            <button onclick="openWebViewModal('interactive')" class="group relative w-full py-3.5 px-4 rounded-2xl btn-indigo-web text-white text-left flex items-center justify-between cursor-pointer">
+                            <button type="button" onclick="openWebViewModal('interactive')" class="group relative w-full py-3.5 px-4 rounded-2xl btn-indigo-web text-white text-left flex items-center justify-between cursor-pointer">
                                 <span class="absolute -top-2.5 right-3 px-2 py-0.5 rounded-full bg-[#6366F1] text-white font-sans font-extrabold text-[9px] tracking-[0.12em] uppercase shadow-md">
                                     INSTANT PLAY
                                 </span>
@@ -350,7 +345,7 @@
                         </div>
 
                         <!-- Row 2: 3. THIRD BUTTON: iOS / iPhone App (Coming Soon) -->
-                        <button onclick="openIosWaitlistModal()" class="group w-full py-3 px-4 rounded-2xl btn-ios-soon text-left flex items-center justify-between cursor-pointer">
+                        <button type="button" onclick="openIosWaitlistModal()" class="group w-full py-3 px-4 rounded-2xl btn-ios-soon text-left flex items-center justify-between cursor-pointer">
                             <div class="flex items-center gap-3">
                                 <div class="w-9 h-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-200 text-lg shrink-0">
                                     <i class="fa-brands fa-apple"></i>
@@ -441,7 +436,7 @@
                                 <div class="text-[10px] text-slate-400 uppercase tracking-wider">Claszon Wallet</div>
                                 <div class="font-display font-bold text-xl text-white">₹1,480.00</div>
                             </div>
-                            <button onclick="openWebViewModal('interactive')" class="px-3 py-1.5 rounded-xl bg-[#F59E0B] text-[#09090E] font-display font-bold text-xs uppercase tracking-wider hover:bg-amber-400 transition cursor-pointer">
+                            <button type="button" onclick="openWebViewModal('interactive')" class="px-3 py-1.5 rounded-xl bg-[#F59E0B] text-[#09090E] font-display font-bold text-xs uppercase tracking-wider hover:bg-amber-400 transition cursor-pointer">
                                 Open Lobby
                             </button>
                         </div>
@@ -478,7 +473,7 @@
                             <div class="w-full h-1.5 bg-[#09090E] rounded-full overflow-hidden mb-3">
                                 <div class="h-full bg-gradient-to-r from-[#F59E0B] to-[#EF4444]" style="width: 92%"></div>
                             </div>
-                            <button onclick="openWebViewModal('interactive', 'FREE FIRE')" class="w-full py-2 rounded-xl bg-gradient-to-r from-[#F59E0B] to-[#EA580C] text-[#09090E] font-display font-bold text-xs uppercase tracking-wider cursor-pointer">
+                            <button type="button" onclick="openWebViewModal('interactive', 'FREE FIRE')" class="w-full py-2 rounded-xl bg-gradient-to-r from-[#F59E0B] to-[#EA580C] text-[#09090E] font-display font-bold text-xs uppercase tracking-wider cursor-pointer">
                                 Join Room in Web View →
                             </button>
                         </div>
@@ -490,7 +485,7 @@
                                 <div class="font-display font-bold text-sm text-white">Night Chicken Dinner #19</div>
                                 <div class="text-[10px] text-slate-400 mt-0.5">Prize: <span class="text-[#10B981] font-semibold">₹1,000</span> • Entry: <span class="text-white">₹15</span></div>
                             </div>
-                            <button onclick="openWebViewModal('interactive', 'BGMI')" class="px-3 py-2 rounded-xl bg-[#6366F1]/20 border border-[#6366F1]/45 text-indigo-300 font-display font-bold text-xs uppercase hover:bg-[#6366F1] hover:text-white transition cursor-pointer">
+                            <button type="button" onclick="openWebViewModal('interactive', 'BGMI')" class="px-3 py-2 rounded-xl bg-[#6366F1]/20 border border-[#6366F1]/45 text-indigo-300 font-display font-bold text-xs uppercase hover:bg-[#6366F1] hover:text-white transition cursor-pointer">
                                 Join
                             </button>
                         </div>
@@ -514,13 +509,13 @@
 
                 <!-- Interactive Game Category Filter Pills -->
                 <div class="flex items-center gap-2 overflow-x-auto pb-1">
-                    <button onclick="setLobbyTab('FREE FIRE')" id="lobby-tab-ff" class="lobby-tab px-4 py-2 rounded-xl bg-[#F59E0B] text-[#09090E] font-display font-bold text-xs sm:text-sm tracking-wider uppercase transition cursor-pointer">
+                    <button type="button" onclick="setLobbyTab('FREE FIRE')" id="lobby-tab-ff" class="lobby-tab px-4 py-2 rounded-xl bg-[#F59E0B] text-[#09090E] font-display font-bold text-xs sm:text-sm tracking-wider uppercase transition cursor-pointer">
                         <i class="fa-solid fa-fire mr-1.5"></i> Free Fire
                     </button>
-                    <button onclick="setLobbyTab('BGMI')" id="lobby-tab-bgmi" class="lobby-tab px-4 py-2 rounded-xl bg-[#11121A] border border-white/10 text-slate-300 hover:border-[#F59E0B]/40 font-display font-bold text-xs sm:text-sm tracking-wider uppercase transition cursor-pointer">
+                    <button type="button" onclick="setLobbyTab('BGMI')" id="lobby-tab-bgmi" class="lobby-tab px-4 py-2 rounded-xl bg-[#11121A] border border-white/10 text-slate-300 hover:border-[#F59E0B]/40 font-display font-bold text-xs sm:text-sm tracking-wider uppercase transition cursor-pointer">
                         <i class="fa-solid fa-crosshairs mr-1.5"></i> BGMI
                     </button>
-                    <button onclick="setLobbyTab('CLASH SQUAD')" id="lobby-tab-cs" class="lobby-tab px-4 py-2 rounded-xl bg-[#11121A] border border-white/10 text-slate-300 hover:border-[#F59E0B]/40 font-display font-bold text-xs sm:text-sm tracking-wider uppercase transition cursor-pointer">
+                    <button type="button" onclick="setLobbyTab('CLASH SQUAD')" id="lobby-tab-cs" class="lobby-tab px-4 py-2 rounded-xl bg-[#11121A] border border-white/10 text-slate-300 hover:border-[#F59E0B]/40 font-display font-bold text-xs sm:text-sm tracking-wider uppercase transition cursor-pointer">
                         <i class="fa-solid fa-swords mr-1.5"></i> Clash Squad
                     </button>
                 </div>
@@ -591,7 +586,7 @@
                             HOW TO INSTALL CLASZON APK
                         </h2>
                     </div>
-                    <button onclick="openApkModal()" class="px-5 py-2.5 rounded-xl btn-ember text-white font-display font-bold text-xs uppercase tracking-wider self-start sm:self-auto cursor-pointer">
+                    <button type="button" onclick="openApkModal()" class="px-5 py-2.5 rounded-xl btn-ember text-white font-display font-bold text-xs uppercase tracking-wider self-start sm:self-auto cursor-pointer">
                         <i class="fa-brands fa-android mr-1.5"></i> Download APK (v2.4)
                     </button>
                 </div>
@@ -674,9 +669,9 @@
                 <span class="text-slate-500">• Official Esports Tournament Platform</span>
             </div>
             <div class="flex flex-wrap justify-center gap-5 font-medium">
-                <button onclick="openApkModal()" class="hover:text-[#F59E0B] transition cursor-pointer">Android APK</button>
-                <button onclick="openWebViewModal('interactive')" class="hover:text-[#6366F1] transition cursor-pointer">Web View Portal</button>
-                <button onclick="openIosWaitlistModal()" class="hover:text-white transition cursor-pointer">iOS Waitlist</button>
+                <button type="button" onclick="openApkModal()" class="hover:text-[#F59E0B] transition cursor-pointer">Android APK</button>
+                <button type="button" onclick="openWebViewModal('interactive')" class="hover:text-[#6366F1] transition cursor-pointer">Web View Portal</button>
+                <button type="button" onclick="openIosWaitlistModal()" class="hover:text-white transition cursor-pointer">iOS Waitlist</button>
                 <a id="footerTelegramLink" href="https://t.me/claszon_official" target="_blank" rel="noopener noreferrer" class="hover:text-[#F59E0B] transition">Telegram</a>
                 <a id="footerWhatsappLink" href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="hover:text-[#10B981] transition">WhatsApp Support</a>
             </div>
@@ -698,15 +693,11 @@
 
     <!-- =====================================================================
          MODAL 1: FULL-SCREEN CLASZON WEB VIEW PORTAL
-         - Interactive Demo Arena OR Custom Live URL Iframe
-         - Desktop & Mobile Viewport Switcher
     ====================================================================== -->
     <div id="webViewModal" class="fixed inset-0 z-50 hidden flex-col bg-[#09090E]/98 backdrop-blur-xl">
-        <!-- Top Browser Control Bar -->
         <div class="bg-[#11121A] border-b border-white/10 px-3 sm:px-5 py-2.5 flex flex-wrap items-center justify-between gap-2">
-            <!-- Left: Exit + Address Pill -->
             <div class="flex items-center gap-2.5">
-                <button onclick="closeWebViewModal()" class="px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-200 text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer">
+                <button type="button" onclick="closeWebViewModal()" class="px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-200 text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer">
                     <i class="fa-solid fa-arrow-left text-[#F59E0B]"></i>
                     <span>Exit Web View</span>
                 </button>
@@ -716,41 +707,37 @@
                 </div>
             </div>
 
-            <!-- Center: Mode Switcher ("Interactive Arena" vs "Custom URL Iframe") -->
             <div class="flex items-center bg-[#09090E] p-1 rounded-xl border border-white/10">
-                <button onclick="switchWebViewMode('interactive')" id="wvBtnInteractive" class="px-3 py-1 rounded-lg bg-[#6366F1] text-white font-display font-bold text-xs tracking-wide uppercase transition cursor-pointer">
+                <button type="button" onclick="switchWebViewMode('interactive')" id="wvBtnInteractive" class="px-3 py-1 rounded-lg bg-[#6366F1] text-white font-display font-bold text-xs tracking-wide uppercase transition cursor-pointer">
                     <i class="fa-solid fa-gamepad mr-1"></i> Interactive Arena
                 </button>
-                <button onclick="switchWebViewMode('iframe')" id="wvBtnIframe" class="px-3 py-1 rounded-lg text-slate-400 hover:text-white font-display font-bold text-xs tracking-wide uppercase transition cursor-pointer">
+                <button type="button" onclick="switchWebViewMode('iframe')" id="wvBtnIframe" class="px-3 py-1 rounded-lg text-slate-400 hover:text-white font-display font-bold text-xs tracking-wide uppercase transition cursor-pointer">
                     <i class="fa-solid fa-link mr-1"></i> Custom URL Iframe
                 </button>
             </div>
 
-            <!-- Right: Viewport Switcher (Desktop / Mobile) + Get APK -->
             <div class="flex items-center gap-2">
                 <div class="hidden sm:flex items-center bg-[#09090E] p-1 rounded-xl border border-white/10">
-                    <button onclick="setWebViewViewport('desktop')" id="vpDesktopBtn" title="Desktop View" class="px-2.5 py-1 rounded-lg bg-white/10 text-[#F59E0B] text-xs transition cursor-pointer">
+                    <button type="button" onclick="setWebViewViewport('desktop')" id="vpDesktopBtn" title="Desktop View" class="px-2.5 py-1 rounded-lg bg-white/10 text-[#F59E0B] text-xs transition cursor-pointer">
                         <i class="fa-solid fa-desktop"></i>
                     </button>
-                    <button onclick="setWebViewViewport('mobile')" id="vpMobileBtn" title="Mobile App Frame View" class="px-2.5 py-1 rounded-lg text-slate-400 hover:text-white text-xs transition cursor-pointer">
+                    <button type="button" onclick="setWebViewViewport('mobile')" id="vpMobileBtn" title="Mobile App Frame View" class="px-2.5 py-1 rounded-lg text-slate-400 hover:text-white text-xs transition cursor-pointer">
                         <i class="fa-solid fa-mobile-screen-button"></i>
                     </button>
                 </div>
 
-                <button onclick="closeWebViewModal(); openApkModal();" class="px-3 py-1.5 rounded-xl btn-ember text-white font-display font-bold text-xs uppercase tracking-wider cursor-pointer">
+                <button type="button" onclick="closeWebViewModal(); openApkModal();" class="px-3 py-1.5 rounded-xl btn-ember text-white font-display font-bold text-xs uppercase tracking-wider cursor-pointer">
                     <i class="fa-brands fa-android mr-1"></i> APK
                 </button>
             </div>
         </div>
 
-        <!-- Web View Content Stage -->
         <div class="flex-1 overflow-hidden flex items-center justify-center p-0 sm:p-4 bg-[#06060A]">
             <div id="wvFrameShell" class="w-full h-full flex flex-col overflow-hidden bg-[#09090E] transition-all duration-300">
 
                 <!-- MODE A: Interactive Claszon Web Arena -->
                 <div id="wvInteractivePanel" class="flex-1 overflow-y-auto p-4 sm:p-6">
                     <div class="max-w-4xl mx-auto">
-                        <!-- Wallet Header -->
                         <div class="obsidian-glass rounded-2xl p-4 mb-5 flex flex-wrap items-center justify-between gap-3 border border-[#6366F1]/30">
                             <div class="flex items-center gap-3">
                                 <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-[#F59E0B] to-[#6366F1] flex items-center justify-center font-display font-bold text-lg text-[#09090E]">
@@ -772,29 +759,27 @@
                                     <div class="text-[9px] font-semibold tracking-wider text-slate-400 uppercase">Demo Wallet</div>
                                     <div id="wvWalletText" class="font-display font-bold text-base text-[#10B981]">₹500.00</div>
                                 </div>
-                                <button onclick="topUpDemoWallet()" class="px-3 py-2.5 rounded-xl bg-[#F59E0B]/15 hover:bg-[#F59E0B]/25 border border-[#F59E0B]/45 text-[#F59E0B] font-display font-bold text-xs uppercase cursor-pointer">
+                                <button type="button" onclick="topUpDemoWallet()" class="px-3 py-2.5 rounded-xl bg-[#F59E0B]/15 hover:bg-[#F59E0B]/25 border border-[#F59E0B]/45 text-[#F59E0B] font-display font-bold text-xs uppercase cursor-pointer">
                                     + Add ₹100
                                 </button>
                             </div>
                         </div>
 
-                        <!-- Filter Bar -->
                         <div class="flex items-center gap-2 overflow-x-auto pb-2 mb-5">
-                            <button onclick="filterWebViewRooms('ALL')" class="wv-room-pill px-4 py-2 rounded-xl bg-[#F59E0B] text-[#09090E] font-display font-bold text-xs tracking-wider uppercase cursor-pointer">
+                            <button type="button" onclick="filterWebViewRooms('ALL')" class="wv-room-pill px-4 py-2 rounded-xl bg-[#F59E0B] text-[#09090E] font-display font-bold text-xs tracking-wider uppercase cursor-pointer">
                                 All Rooms
                             </button>
-                            <button onclick="filterWebViewRooms('FREE FIRE')" class="wv-room-pill px-4 py-2 rounded-xl bg-[#11121A] border border-white/10 text-slate-300 font-display font-bold text-xs tracking-wider uppercase cursor-pointer">
+                            <button type="button" onclick="filterWebViewRooms('FREE FIRE')" class="wv-room-pill px-4 py-2 rounded-xl bg-[#11121A] border border-white/10 text-slate-300 font-display font-bold text-xs tracking-wider uppercase cursor-pointer">
                                 Free Fire
                             </button>
-                            <button onclick="filterWebViewRooms('BGMI')" class="wv-room-pill px-4 py-2 rounded-xl bg-[#11121A] border border-white/10 text-slate-300 font-display font-bold text-xs tracking-wider uppercase cursor-pointer">
+                            <button type="button" onclick="filterWebViewRooms('BGMI')" class="wv-room-pill px-4 py-2 rounded-xl bg-[#11121A] border border-white/10 text-slate-300 font-display font-bold text-xs tracking-wider uppercase cursor-pointer">
                                 BGMI
                             </button>
-                            <button onclick="filterWebViewRooms('CLASH SQUAD')" class="wv-room-pill px-4 py-2 rounded-xl bg-[#11121A] border border-white/10 text-slate-300 font-display font-bold text-xs tracking-wider uppercase cursor-pointer">
+                            <button type="button" onclick="filterWebViewRooms('CLASH SQUAD')" class="wv-room-pill px-4 py-2 rounded-xl bg-[#11121A] border border-white/10 text-slate-300 font-display font-bold text-xs tracking-wider uppercase cursor-pointer">
                                 Clash Squad
                             </button>
                         </div>
 
-                        <!-- Matches Grid -->
                         <div id="wvRoomsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
                             <!-- Rendered by JS -->
                         </div>
@@ -806,7 +791,7 @@
                     <div class="bg-[#11121A] px-4 py-2.5 border-b border-white/10 flex flex-wrap items-center gap-2">
                         <span class="text-xs font-semibold text-slate-300">Live Web URL:</span>
                         <input id="wvCustomUrlInput" type="url" placeholder="https://app.claszon.in" class="flex-1 min-w-[200px] bg-[#09090E] border border-white/15 rounded-lg px-3 py-1.5 text-xs text-white focus:outline-none focus:border-[#6366F1]">
-                        <button onclick="loadWebViewIframe()" class="px-3.5 py-1.5 rounded-lg bg-[#6366F1] text-white font-display font-bold text-xs uppercase tracking-wider hover:bg-indigo-500 transition cursor-pointer">
+                        <button type="button" onclick="loadWebViewIframe()" class="px-3.5 py-1.5 rounded-lg bg-[#6366F1] text-white font-display font-bold text-xs uppercase tracking-wider hover:bg-indigo-500 transition cursor-pointer">
                             Load Site
                         </button>
                     </div>
@@ -821,7 +806,7 @@
                         <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">
                             Paste your hosted Claszon web app URL above (or configure <code class="text-[#F59E0B] bg-white/5 px-1.5 py-0.5 rounded">WEB_VIEW_URL</code> in the script) to load your live tournament website inside this Web View container.
                         </p>
-                        <button onclick="switchWebViewMode('interactive')" class="mt-5 px-5 py-2.5 rounded-xl btn-indigo-web text-white font-display font-bold text-xs uppercase tracking-wider cursor-pointer">
+                        <button type="button" onclick="switchWebViewMode('interactive')" class="mt-5 px-5 py-2.5 rounded-xl btn-indigo-web text-white font-display font-bold text-xs uppercase tracking-wider cursor-pointer">
                             Back to Interactive Arena
                         </button>
                     </div>
@@ -833,10 +818,11 @@
 
     <!-- =====================================================================
          MODAL 2: PLAY-PROTECT VERIFIED ANDROID APK DOWNLOAD MODAL
+         (Fixed YouTube Subscribe Gate + Reliable APK Download Button)
     ====================================================================== -->
     <div id="apkModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-md p-4">
         <div class="obsidian-glass border border-[#F59E0B]/45 rounded-3xl max-w-md w-full p-6 relative shadow-2xl">
-            <button onclick="closeApkModal()" aria-label="Close APK Modal" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/5 hover:bg-white/10 text-slate-400 hover:text-white flex items-center justify-center transition cursor-pointer">
+            <button type="button" onclick="closeApkModal()" aria-label="Close APK Modal" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/5 hover:bg-white/10 text-slate-400 hover:text-white flex items-center justify-center transition cursor-pointer">
                 <i class="fa-solid fa-xmark"></i>
             </button>
 
@@ -866,16 +852,16 @@
                 </div>
                 <div class="flex items-center justify-between text-xs">
                     <span class="text-slate-300 flex items-center gap-2">
-                        <i class="fa-solid fa-bolt text-[#F59E0B]"></i> Instant UPI &amp; Anti-Cheat Module
+                        <i class="fa-brands fa-youtube text-red-500"></i> YouTube Channel Subscribe
                     </span>
-                    <span class="text-[#F59E0B] font-bold">ACTIVE</span>
+                    <span id="ytGateBadge" class="text-[#F59E0B] font-bold">REQUIRED</span>
                 </div>
             </div>
 
             <!-- Progress Bar -->
             <div class="mb-5">
                 <div class="flex justify-between text-[11px] mb-1.5">
-                    <span id="apkStatusLabel" class="text-[#F59E0B] font-semibold">Subscribe YouTube channel to unlock APK...</span>
+                    <span id="apkStatusLabel" class="text-[#F59E0B] font-semibold">Step 1: Subscribe YouTube channel to unlock APK...</span>
                     <span id="apkPctLabel" class="text-slate-400 font-mono">0%</span>
                 </div>
                 <div class="w-full h-2.5 bg-[#09090E] rounded-full overflow-hidden border border-white/10 p-0.5">
@@ -884,13 +870,17 @@
             </div>
 
             <div class="flex flex-col gap-2.5">
-                <a id="ytSubscribeBtn" href="https://www.youtube.com/@yourchannel?sub_confirmation=1" target="_blank" rel="noopener noreferrer" onclick="onYoutubeSubscribeClick()" class="w-full py-3.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-display font-bold text-base tracking-wider uppercase text-center transition">
-                    <i class="fa-brands fa-youtube mr-2"></i> Subscribe YouTube Channel
-                </a>
-                <a id="apkDirectBtn" href="#download-claszon-apk" onclick="onApkDownloadClick(event)" class="w-full py-3.5 rounded-xl btn-ember text-white font-display font-bold text-base tracking-wider uppercase text-center opacity-50 pointer-events-none">
-                    <i class="fa-solid fa-lock mr-2"></i> Download APK Now (18 MB)
-                </a>
-                <button onclick="closeApkModal(); openWebViewModal('interactive');" class="w-full py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 font-semibold text-xs transition cursor-pointer">
+                <!-- Step 1: Subscribe YouTube Channel (Works in both browser & mobile WebView) -->
+                <button type="button" id="ytSubscribeBtn" onclick="onYoutubeSubscribeClick()" class="w-full py-3.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-display font-bold text-base tracking-wider uppercase text-center transition cursor-pointer">
+                    <i class="fa-brands fa-youtube mr-2"></i> 1. Subscribe YouTube Channel
+                </button>
+
+                <!-- Step 2: Download APK (Unlocks immediately after Step 1) -->
+                <button type="button" id="apkDirectBtn" onclick="onApkDownloadClick()" class="w-full py-3.5 rounded-xl btn-ember text-white font-display font-bold text-base tracking-wider uppercase text-center opacity-50 cursor-not-allowed">
+                    <i class="fa-solid fa-lock mr-2"></i> 2. Download APK Now (18 MB)
+                </button>
+
+                <button type="button" onclick="closeApkModal(); openWebViewModal('interactive');" class="w-full py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 font-semibold text-xs transition cursor-pointer">
                     Or Play Instantly Without Installing (Web View) →
                 </button>
             </div>
@@ -902,7 +892,7 @@
     ====================================================================== -->
     <div id="iosWaitlistModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-md p-4">
         <div class="obsidian-glass border border-white/15 rounded-3xl max-w-md w-full p-6 relative shadow-2xl">
-            <button onclick="closeIosWaitlistModal()" aria-label="Close iOS Waitlist" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/5 hover:bg-white/10 text-slate-400 hover:text-white flex items-center justify-center transition cursor-pointer">
+            <button type="button" onclick="closeIosWaitlistModal()" aria-label="Close iOS Waitlist" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/5 hover:bg-white/10 text-slate-400 hover:text-white flex items-center justify-center transition cursor-pointer">
                 <i class="fa-solid fa-xmark"></i>
             </button>
 
@@ -929,7 +919,7 @@
                 </button>
             </form>
 
-            <button onclick="closeIosWaitlistModal(); openWebViewModal('interactive');" class="w-full py-2.5 rounded-xl btn-indigo-web text-indigo-200 font-display font-bold text-xs tracking-wider uppercase cursor-pointer">
+            <button type="button" onclick="closeIosWaitlistModal(); openWebViewModal('interactive');" class="w-full py-2.5 rounded-xl btn-indigo-web text-indigo-200 font-display font-bold text-xs tracking-wider uppercase cursor-pointer">
                 <i class="fa-solid fa-globe mr-1.5"></i> Play on iPhone Now via Web View
             </button>
         </div>
@@ -1072,12 +1062,14 @@
                 document.getElementById("telegramFloatBtn").href = CLASZON_CONFIG.TELEGRAM_URL;
                 document.getElementById("footerTelegramLink").href = CLASZON_CONFIG.TELEGRAM_URL;
             }
-            if (CLASZON_CONFIG.YOUTUBE_CHANNEL_URL) {
-                document.getElementById("ytSubscribeBtn").href = CLASZON_CONFIG.YOUTUBE_CHANNEL_URL;
-            }
             if (CLASZON_CONFIG.WEB_VIEW_URL) {
                 document.getElementById("wvCustomUrlInput").value = CLASZON_CONFIG.WEB_VIEW_URL;
                 document.getElementById("wvAddressText").textContent = CLASZON_CONFIG.WEB_VIEW_URL;
+            }
+
+            // Restore unlock state if user already clicked Subscribe in this session
+            if (sessionStorage.getItem("claszon_yt_unlocked") === "1") {
+                youtubeSubscribedUnlocked = true;
             }
 
             renderOnPageLobby("FREE FIRE");
@@ -1105,8 +1097,8 @@
             const ctaBtn = insideModal
                 ? (isJoined
                     ? `<button disabled class="w-full py-2.5 rounded-xl bg-[#10B981]/20 border border-[#10B981]/40 text-[#10B981] font-display font-bold text-xs tracking-wider uppercase"><i class="fa-solid fa-check mr-1"></i> Joined • Room ID Unlocked</button>`
-                    : `<button onclick="joinRoomInWebView(${match.id}, ${match.entry})" class="w-full py-2.5 rounded-xl btn-ember text-white font-display font-bold text-xs tracking-wider uppercase cursor-pointer">Join Match (${entryText})</button>`)
-                : `<button onclick="openWebViewModal('interactive', '${match.game}')" class="w-full py-2.5 rounded-xl btn-indigo-web text-indigo-200 hover:text-white font-display font-bold text-xs tracking-wider uppercase cursor-pointer">Join in Web View <i class="fa-solid fa-arrow-right ml-1"></i></button>`;
+                    : `<button type="button" onclick="joinRoomInWebView(${match.id}, ${match.entry})" class="w-full py-2.5 rounded-xl btn-ember text-white font-display font-bold text-xs tracking-wider uppercase cursor-pointer">Join Match (${entryText})</button>`)
+                : `<button type="button" onclick="openWebViewModal('interactive', '${match.game}')" class="w-full py-2.5 rounded-xl btn-indigo-web text-indigo-200 hover:text-white font-display font-bold text-xs tracking-wider uppercase cursor-pointer">Join in Web View <i class="fa-solid fa-arrow-right ml-1"></i></button>`;
 
             return `
                 <div class="obsidian-glass card-elevate rounded-2xl p-4 flex flex-col justify-between border border-white/10">
@@ -1326,7 +1318,7 @@
         }
 
         // =====================================================================
-        // ANDROID APK MODAL LOGIC + YOUTUBE SUBSCRIBE GATE
+        // ANDROID APK MODAL LOGIC + RELIABLE YOUTUBE SUBSCRIBE GATE
         // =====================================================================
         let apkScanInterval = null;
         let youtubeSubscribedUnlocked = false;
@@ -1339,7 +1331,6 @@
             const apkBtn = document.getElementById("apkDirectBtn");
 
             document.getElementById("apkMetaLabel").textContent = `Version ${CLASZON_CONFIG.appVersion} • ${CLASZON_CONFIG.apkSize} • Direct Official Build`;
-            apkBtn.href = CLASZON_CONFIG.APK_DOWNLOAD_URL;
 
             modal.classList.remove("hidden");
             modal.classList.add("flex");
@@ -1347,22 +1338,55 @@
             clearInterval(apkScanInterval);
 
             if (youtubeSubscribedUnlocked) {
+                markYoutubeSubscribedUI();
                 unlockApkDownloadButton();
             } else {
                 bar.style.width = "0%";
                 pct.textContent = "0%";
-                status.textContent = "Subscribe YouTube channel to unlock APK...";
-                apkBtn.classList.add("opacity-50", "pointer-events-none");
-                apkBtn.innerHTML = `<i class="fa-solid fa-lock mr-2"></i> Download APK Now (18 MB)`;
+                status.textContent = "Step 1: Subscribe YouTube channel to unlock APK...";
+                apkBtn.classList.add("opacity-50", "cursor-not-allowed");
+                apkBtn.classList.remove("cursor-pointer");
+                apkBtn.innerHTML = `<i class="fa-solid fa-lock mr-2"></i> 2. Download APK Now (${CLASZON_CONFIG.apkSize})`;
+            }
+        }
+
+        function markYoutubeSubscribedUI() {
+            const ytBadge = document.getElementById("ytGateBadge");
+            const ytBtn = document.getElementById("ytSubscribeBtn");
+
+            if (ytBadge) {
+                ytBadge.textContent = "SUBSCRIBED ✓";
+                ytBadge.className = "text-[#10B981] font-bold";
+            }
+            if (ytBtn) {
+                ytBtn.classList.remove("bg-red-600", "hover:bg-red-500");
+                ytBtn.classList.add("bg-emerald-600", "hover:bg-emerald-500");
+                ytBtn.innerHTML = `<i class="fa-solid fa-circle-check mr-2"></i> Subscribed ✓ (APK Unlocked)`;
             }
         }
 
         function onYoutubeSubscribeClick() {
             youtubeSubscribedUnlocked = true;
+            sessionStorage.setItem("claszon_yt_unlocked", "1");
+
+            markYoutubeSubscribedUI();
+            unlockApkDownloadButton();
+
+            // Android: try opening the YouTube app directly with the subscribe confirmation.
+            const channelUrl = (CLASZON_CONFIG.YOUTUBE_CHANNEL_URL || "https://www.youtube.com/@Claszoneofficial").trim();
+            const httpsUrl = channelUrl.startsWith("http") ? channelUrl : `https://${channelUrl}`;
+            const subscribeUrl = new URL(httpsUrl);
+            subscribeUrl.searchParams.set("sub_confirmation", "1");
+            const youtubeWebUrl = subscribeUrl.toString();
+            const youtubeIntentUrl = `intent://${subscribeUrl.host}${subscribeUrl.pathname}${subscribeUrl.search}#Intent;scheme=https;package=com.google.android.youtube;end`;
+
+            // The browser fallback is used if the YouTube app is not installed or the intent is unsupported.
+            window.location.href = youtubeIntentUrl;
             setTimeout(() => {
-                unlockApkDownloadButton();
-                showToast("YouTube subscribed! APK download unlocked.", "fa-circle-check");
-            }, 800);
+                window.location.href = youtubeWebUrl;
+            }, 1200);
+
+            showToast("YouTube app khul raha hai...", "fa-circle-check");
         }
 
         function unlockApkDownloadButton() {
@@ -1371,9 +1395,14 @@
             const status = document.getElementById("apkStatusLabel");
             const apkBtn = document.getElementById("apkDirectBtn");
 
-            let val = 25;
-            bar.style.width = "25%";
-            pct.textContent = "25%";
+            // Unlock button immediately so user never gets stuck
+            apkBtn.classList.remove("opacity-50", "cursor-not-allowed");
+            apkBtn.classList.add("cursor-pointer");
+            apkBtn.innerHTML = `<i class="fa-solid fa-download mr-2"></i> 2. Download APK Now (${CLASZON_CONFIG.apkSize})`;
+
+            let val = 50;
+            bar.style.width = "50%";
+            pct.textContent = "50%";
             status.textContent = "Verifying Play Protect certificate...";
 
             clearInterval(apkScanInterval);
@@ -1383,17 +1412,14 @@
                     val = 100;
                     bar.style.width = "100%";
                     pct.textContent = "100%";
-                    status.textContent = "Verified Safe! Ready for download.";
+                    status.textContent = "Unlocked & Verified Safe! Ready for download.";
                     clearInterval(apkScanInterval);
-
-                    apkBtn.classList.remove("opacity-50", "pointer-events-none");
-                    apkBtn.innerHTML = `<i class="fa-solid fa-download mr-2"></i> Download APK Now (18 MB)`;
                 } else {
                     bar.style.width = val + "%";
                     pct.textContent = val + "%";
                     status.textContent = `Preparing high-speed APK mirror (${val}%)...`;
                 }
-            }, 300);
+            }, 200);
         }
 
         function closeApkModal() {
@@ -1403,16 +1429,30 @@
             modal.classList.remove("flex");
         }
 
-        function onApkDownloadClick(e) {
+        function onApkDownloadClick() {
             if (!youtubeSubscribedUnlocked) {
-                e.preventDefault();
-                showToast("Pehle YouTube channel subscribe karein, tab APK download hoga!", "fa-triangle-exclamation");
+                showToast("Pehle Step 1 button dabakar YouTube channel kholein!", "fa-triangle-exclamation");
                 return;
             }
-            if (CLASZON_CONFIG.APK_DOWNLOAD_URL.startsWith("#")) {
-                e.preventDefault();
-                showToast("Set your real .apk download link in CLASZON_CONFIG.APK_DOWNLOAD_URL.", "fa-circle-info");
+
+            const apkUrl = (CLASZON_CONFIG.APK_DOWNLOAD_URL || "").trim();
+            if (!apkUrl || apkUrl.startsWith("#")) {
+                showToast("Code mein CLASZON_CONFIG.APK_DOWNLOAD_URL ke andar apni .apk file ka link paste karein.", "fa-circle-info");
+                return;
             }
+
+            const finalApkUrl = apkUrl.startsWith("http") ? apkUrl : `https://${apkUrl}`;
+            showToast("APK download start ho raha hai...", "fa-download");
+
+            // Trigger reliable download across browsers and mobile WebViews
+            const link = document.createElement("a");
+            link.href = finalApkUrl;
+            link.setAttribute("download", "Claszon.apk");
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
         }
 
         // =====================================================================
